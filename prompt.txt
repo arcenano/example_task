@@ -1,0 +1,2 @@
+Implement the simple synchronous adder described in docs/Specification.md.
+Write the RTL in sources/simple_adder.sv so that the hidden tests pass.
