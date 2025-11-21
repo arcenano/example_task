@@ -6,7 +6,6 @@ module simple_adder (
     output reg [7:0] sum
 );
     always @(posedge clk) begin
-        // TODO: replace placeholder with registered sum of a and b
-        sum <= 8'd0;
+        sum <= a + b;  // Complete implementation
     end
 endmodule
